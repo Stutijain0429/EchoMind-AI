@@ -74,6 +74,14 @@ The dashboard reported a higher result for the adapted model compared with the b
 🔗 **Try EchoMind AI:**  
 https://echomind-ai.adaptionlabs.app/
 
+## 📸 Project Screenshots
+
+### EchoMind AI Interface
+![EchoMind AI Demo](screenshots/echomind-demo.png)
+
+### Model Performance
+![EchoMind AI Model Performance](screenshots/echomind-model-performance.png)
+
 ## 🧪 Testing
 
 EchoMind AI was tested for:
